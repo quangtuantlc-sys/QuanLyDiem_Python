@@ -39,3 +39,6 @@ QuanLyDiem_Python/
 - Ho va ten: Dinh Quang Tuan
 - Ma sinh vien: [Dien ma sinh vien cua ban]
 - Lop: [Dien ten lop cua ban]
+
+## Ghi chu cap nhat
+- Da kiem thu day du chuc nang tinh diem trung binh, xep loai va xuat bao cao thong ke.
