@@ -1,0 +1,4 @@
+=== BAO CAO THONG KE DIEM HOC TAP ===
+Tong so sinh vien: 5
+Diem trung binh cao nhat: 10.0
+Sinh vien dat ket qua cao nhat: Quang Tuan (SV04)
