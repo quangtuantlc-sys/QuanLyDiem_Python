@@ -1,0 +1,10 @@
+Ma SV    Ho Ten           Python   CSDL     Diem TB   Xep Loai
+-----------------------------------------------------------------
+SV01     Nguyen An        8.0      7.5      7.75      Kha
+SV02     Tran Binh        6.5      7.0      6.75      Kha
+SV03     Le Chi           9.0      9.5      9.25      Gioi
+SV04     Pham Dung        5.0      6.0      5.5       Trung binh
+SV05     Hoang Giang      4.0      5.0      4.5       Yeu
+-----------------------------------------------------------------
+Sinh vien co diem trung binh cao nhat: Le Chi (SV03) - Diem TB: 9.25
+Da luu bao cao tai: /home/quang/QuanLyDiem_Python/result/baocao.txt
