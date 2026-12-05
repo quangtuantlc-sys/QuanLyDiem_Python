@@ -1,5 +1,4 @@
 __pycache__/
-*.pyc
-*.pyo
-.vscode/
-.idea/
+*.py[cod]
+*$py.class
+.pytest_cache/
